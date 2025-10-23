@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cryptosy - Edukasi Crypto</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        header {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+        header h1 {
+            font-size: 2.5em;
+            margin: 0;
+            font-weight: 600;
+        }
+        header p {
+            font-size: 1.2em;
+            margin: 10px 0 0;
+            font-weight: 300;
+        }
+        nav {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: #28a745;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            flex: 1;
+        }
+        .crypto-card {
+            background: white;
+            padding: 30px;
+            margin: 20px 0;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .crypto-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+        }
+        .crypto-card h2 {
+            color: #007bff;
+            margin-top: 0;
+            font-weight: 600;
+        }
+        button {
+            background: linear-gradient(45deg, #28a745, #20c997);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            cursor: pointer;
+            border-radius: 25px;
+            font-size: 1em;
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+        button:hover {
+            background: linear-gradient(45deg, #218838, #17a2b8);
+            transform: scale(1.05);
+        }
+        .hidden {
+            display: none;
+        }
+        .detail {
+            margin-top: 20px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 5px solid #007bff;
+        }
+        footer {
+            background: rgba(0, 0, 0, 0.9);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: auto;
+        }
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+            nav a {
+                margin: 0 10px;
+            }
+            .crypto-card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cryptosy</h1>
+        <p>Edukasi Cryptocurrency untuk Pemula</p>
+    </header>
+    <nav>
+        <a href="#apa-itu">Apa Itu Crypto?</a>
+        <a href="#bitcoin">Apa Itu Bitcoin?</a>
+        <a href="#satoshi">Siapa Itu Satoshi?</a>
+        <a href="#cara-kerja">Cara Kerja</a>
+        <a href="#tips">Tips Edukasi</a>
+        <a href="#strategi-trading">Strategi Trading</a>
+    </nav>
+    <section id="apa-itu">
+        <div class="crypto-card">
+            <h2>Apa Itu Cryptocurrency?</h2>
+            <p>Cryptocurrency adalah mata uang digital yang menggunakan teknologi blockchain untuk keamanan dan desentralisasi. Contohnya Bitcoin dan Ethereum. Tidak dikontrol oleh bank sentral.</p>
+            <button onclick="toggleInfo('detail-apa')">Pelajari Lebih Lanjut</button>
+            <div id="detail-apa" class="hidden detail">
+                <p>Crypto pertama kali diperkenalkan oleh Satoshi Nakamoto pada 2008 melalui whitepaper Bitcoin. Ini memungkinkan transaksi peer-to-peer tanpa perantara.</p>
+            </div>
+        </div>
+    </section>
+    <section id="bitcoin">
+        <div class="crypto-card">
+            <h2>Apa Itu Bitcoin?</h2>
+            <p>Bitcoin adalah cryptocurrency pertama yang diciptakan oleh Satoshi Nakamoto pada 2009. Ini adalah mata uang digital terdesentralisasi yang beroperasi tanpa bank atau pemerintah, menggunakan blockchain untuk mencatat transaksi.</p>
+            <button onclick="toggleInfo('detail-bitcoin')">Pelajari Lebih Lanjut</button>
+            <div id="detail-bitcoin" class="hidden detail">
+                <p><strong>Cara Kerja:</strong> Bitcoin menggunakan proof-of-work, di mana miner memecahkan puzzle matematika untuk menambahkan blok baru ke blockchain. Total supply Bitcoin terbatas pada 21 juta koin.</p>
+                <p><strong>Keunggulan:</strong> Desentralisasi, transparansi, dan resistensi terhadap inflasi. Banyak digunakan sebagai penyimpan nilai digital (digital gold).</p>
+                <p><strong>Risiko:</strong> Volatilitas harga tinggi, risiko keamanan (hack), dan regulasi yang berubah. Selalu lakukan riset sebelum berinvestasi.</p>
+                <p><strong>Fakta Menarik:</strong> Harga Bitcoin pernah mencapai $69.000 pada 2021, dan sekarang digunakan di banyak negara untuk pembayaran.</p>
+            </div>
+        </div>
+    </section>
+    <section id="satoshi">
+        <div class="crypto-card">
+            <h2>Siapa Itu Satoshi Nakamoto?</h2>
+            <p>Satoshi Nakamoto adalah pseudonim misterius yang digunakan oleh pencipta Bitcoin. Ia merilis whitepaper Bitcoin pada 2008 dan menambang blok genesis pada 2009, yang menandai awal era cryptocurrency.</p>
+            <button onclick="toggleInfo('detail-satoshi')">Pelajari Lebih Lanjut</button>
+            <div id="detail-satoshi" class="hidden detail">
+                <p><strong>Latar Belakang:</strong> Identitas asli Satoshi tidak diketahui—banyak spekulasi bahwa ia individu atau kelompok. Ia menghilang dari komunitas pada 2011 setelah menyerahkan pengembangan Bitcoin ke pengembang lain.</p>
+                <p><strong>Kontribusi Utama:</strong> Satoshi memperkenalkan konsep blockchain, proof-of-work, dan transaksi peer-to-peer tanpa perantara. Ini merevolusi keuangan dengan memungkinkan uang digital yang aman dan terdesentralisasi.</p>
+                <p><strong>Pengaruh:</strong> Tanpa Satoshi, crypto seperti yang kita kenal mungkin tidak ada. Ia memegang jutaan Bitcoin (sekitar 1 juta BTC) yang belum pernah disentuh, menjadikannya salah satu orang terkaya di dunia secara teoritis.</p>
+                <p><strong>Edukasi Penting:</strong> Pelajari whitepaper Satoshi untuk memahami dasar crypto. Ini mengajarkan tentang desentralisasi dan keamanan digital—fondasi untuk semua altcoin.</p>
+            </div>
+        </div>
+    </section>
+    <section id="cara-kerja">
+        <div class="crypto-card">
+            <h2>Cara Kerja Cryptocurrency</h2>
+            <p>Crypto menggunakan blockchain, yaitu rantai blok data yang terdistribusi. Setiap transaksi diverifikasi oleh jaringan node, dan miner (atau validator) menambahkan blok baru.</p>
+            <button onclick="toggleInfo('detail-cara')">Pelajari Lebih Lanjut</button>
+            <div id="detail-cara" class="hidden detail">
+                <p>Proses ini melibatkan kriptografi untuk keamanan. Misalnya, Bitcoin menggunakan proof-of-work, sementara Ethereum beralih ke proof-of-stake.</p>
+            </div>
+        </div>
+    </section>
+    <section id="tips">
+        <div class="crypto-card">
+            <h2>Tips Edukasi Crypto</h2>
+            <p>Pelajari dasar sebelum berinvestasi. Gunakan sumber terpercaya seperti CoinMarketCap atau Binance Academy. Selalu lakukan riset sendiri (DYOR).</p>
+            <button onclick="toggleInfo('detail-tips')">Pelajari Lebih Lanjut</button>
+            <div id="detail-tips" class="hidden detail">
+                <p>Jangan investasikan uang yang tidak bisa Anda rugi. Gunakan wallet aman seperti MetaMask, dan hindari scam dengan memverifikasi situs resmi.</p>
+            </div>
+        </div>
+    </section>
+    <section id="strategi-trading">
+        <div class="crypto-card">
+            <h2>Edukasi dan Strategi Trading untuk Pemula</h2>
+            <p>Trading crypto melibatkan membeli dan menjual aset digital untuk mendapatkan keuntungan. Untuk pemula, fokuslah pada edukasi dasar dan strategi sederhana. Ingat, trading berisiko tinggi—selalu mulai kecil.</p>
+            <button onclick="toggleInfo('detail-strategi')">Pelajari Lebih Lanjut</button>
+            <div id="detail-strategi" class="hidden detail">
+                <p><strong>Analisis Dasar:</strong> Pelajari berita, regulasi, dan adopsi crypto. Misalnya, lihat bagaimana peristiwa global mempengaruhi harga Bitcoin.</p>
+                <p><strong>Analisis Teknis:</strong> Gunakan grafik untuk melihat pola seperti moving averages atau RSI (Relative Strength Index). Alat seperti TradingView bisa membantu.</p>
+                <p><strong>Strategi Sederhana:</strong> 
+                    <ul>
+                        <li><strong>Buy-and-Hold:</strong> Beli crypto dan tahan jangka panjang, seperti investasi di Bitcoin selama bull run.</li>
+                        <li><strong>Dollar-Cost Averaging (DCA):</strong> Beli sedikit crypto secara rutin (misalnya, $50 per minggu) untuk mengurangi risiko volatilitas.</li>
+                        <li><strong>Stop-Loss:</strong> Tetapkan batas kerugian otomatis untuk melindungi modal.</li>
+                    </ul>
+                </p>
+                <p><strong>Tips untuk Pemula:</strong> Mulai dengan demo trading di platform seperti Binance atau Coinbase. Jangan gunakan uang pinjaman, dan diversifikasi portofolio. Edukasi terus-menerus melalui buku seperti "The Bitcoin Standard" atau kursus online.</p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>Dibuat oleh Aditya Rizqi | © 2023 Cryptosy</p>
+    </footer>
+    <script>
+        function toggleInfo(id) {
+            const element = document.getElementById(id);
+            element.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>
